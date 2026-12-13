@@ -42,7 +42,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: denoland/setup-deno@v2
         with:
-          deno-version: 2.9.8
+          deno-version: v2.9.9
       - uses: pnpm/action-setup@v6
         name: Install pnpm
         with:
