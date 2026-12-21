@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.4.0](https://github.com/mynaparrot/plugNmeet-sdk-js/compare/v2.3.1...v2.4.0) (2026-12-21)
+
+
+### Features
+
+* 1-on-1 AI agent ([595fd87](https://github.com/mynaparrot/plugNmeet-sdk-js/commit/595fd87b516566ad759eff8c47e007169777cfc4))
+
 ## [2.3.1](https://github.com/mynaparrot/plugNmeet-sdk-js/compare/v2.3.0...v2.3.1) (2026-11-08)
 
 
